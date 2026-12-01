@@ -7,63 +7,65 @@ import "./menu.scss";
 
 const cocktails = [
   {
-    name: "The London Cut",
-    price: "£9.50",
-    flavourProfile: "Crisp with a kick",
+    name: "A Walk on the Wild Side",
+    price: "£12.00",
     specs:
-      "Beefeater Gin, Chilli & Ginger Syrup, Fresh Cucumber, Mint, Chilli, Lime",
+      "Monkey 47 Sloe Gin, Absolut Wild Berry, Sugar, Lemon Juice, Raspberry Purée, a Dash of Aquafaba",
   },
   {
-    name: "Dance with the devil no.2",
-    price: "£9.00",
-    flavourProfile: "Elio’s Long Island",
+    name: "Irish Espresso Martini",
+    price: "£12.00",
     specs:
-      "Sloe Gin, Southern Comfort, Lychee Liqueur, Cointreau, Aperol, Lime, Lemonade",
+      "Kraken, Cazcabel Coffee, Homemade Guinness Syrup, Espresso, Guinness Float",
   },
   {
-    name: "The Tropics",
-    price: "£10.00",
-    flavourProfile: "Tropical sweet & sour",
+    name: "Peach Iced Tea",
+    price: "£12.00",
     specs:
-      "Dead Man’s Fingers Coconut & Mango Rums, Vanilla Syrup, Lime",
+      "Grey Goose Peach & Rosemary, Archers, Homemade Earl Grey Syrup, Lemon Juice, topped with London Essence White Peach & Jasmine",
   },
   {
-    name: "The Breakfast Club",
-    price: "£9.50",
-    flavourProfile: "The VBL all grown up",
+    name: "Mango Tiki",
+    price: "£12.00",
     specs:
-      "Vodka, Blackcurrant Jam, Crème De Mure, Lemon, Lemonade",
+      "Langs Mango & Ginger, Absolut Mango, Pineapple Juice, Mango Shotta, Lime Juice, Sugar Syrup, Passionfruit Purée",
   },
   {
-    name: "Mexican Root",
-    price: "£10.00",
-    flavourProfile: "Fresh & spiced",
+    name: "Junebug",
+    price: "£12.00",
     specs:
-      "Whitley Neil Rhubarb & Ginger Gin, Olmeca Tequila, Cucumber, Lime, Ginger Beer",
+      "Midori, Malibu, Crème de Banane, Pineapple Juice, Sugar Syrup, Lime Juice, a Dash of Aquafaba",
   },
   {
-    name: "International I.P.A.",
-    price: "£10.00",
-    flavourProfile: "Hoppy & Fresh",
+    name: "Pick n’ Mix",
+    price: "£12.00",
     specs:
-      "Peach Sake, Pisco, St Germain, Neck Oil Syrup, Lemon, Neck Oil Float",
+      "Blackberry Whitley Neill, Kwai Feh, Cranberry Juice, Sugar Syrup, Lime Juice, Raspberry & Passionfruit Purée",
   },
   {
-    name: "irish espresso martini",
-    price: "£10.50",
-    flavourProfile: "Strong & bold",
+    name: "Honeydew Sour",
+    price: "£12.00",
     specs:
-      "Kraken, Cazcabel Coffee, Guinness Syrup, Espresso, Guinness Float",
+      "Muddled Honeydew Melon & Honey, Grey Goose Watermelon & Basil, Lemon Juice, Sugar Syrup, a Dash of Aquafaba",
   },
   {
-    name: "The Agave Orchard",
-    price: "£10.50",
-    flavourProfile: "So fresh & so clean",
+    name: "Old Barbados",
+    price: "£12.00",
     specs:
-      "Olmeca Tequila, Cider Syrup, Apple, Elderflower, Lime, Mint",
+      "Bumbu Rum, Lime Juice, Angostura Bitters, Sugar Syrup, topped with Prosecco",
   },
-
-
+  {
+    name: "Honey Old Fashioned",
+    price: "£12.00",
+    specs:
+      "Monkey Shoulder, Jack Daniel’s Honey, Angostura Bitters, Brown Sugar, Extra Honey",
+  },
+  {
+    name: "Raspberry Ripple",
+    price: "£12.00",
+    specs:
+      "Bacardi Raspberry, Beefeater Pink, Lemon Juice, Pineapple Juice, Grenadine, Raspberry Purée",
+  },
 ];
 
 const Menu = () => {
@@ -74,7 +76,7 @@ const Menu = () => {
     <section id='menu' className="menu-container">
       <div className="section-titles">
         <h3>Menu</h3>
-        <h2>- Cocktails -</h2>
+        <h2>- Signature Cocktails -</h2>
       </div>
       <div className="menu-image-container">
         <img
@@ -99,7 +101,7 @@ const Menu = () => {
           />
         ))}
       </div>
-    <BtnMain btnText="See full menu" link="/assets/Menu.pdf" />
+    <BtnMain btnText="See full menu" link="/assets/elios-drinks-menu.pdf" />
     </section>
   );
 };

@@ -9,7 +9,9 @@ const CocktailElement = ({name, price, flavourProfile, specs}) => {
                 <h3>{price}</h3>
             </div>
             <div>
-                <p className='flavour-profile' style={{fontStyle: "italic"}}>{flavourProfile}</p>
+                {flavourProfile && (
+                    <p className='flavour-profile' style={{fontStyle: "italic"}}>{flavourProfile}</p>
+                )}
                 <p className='specs'>{specs}</p>
             </div>
         </article>

@@ -13,9 +13,6 @@ nav {
   transform: translateX(50%);
   justify-content: space-around;
 
-  clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
-  animation: wipe-left 2.5s ease-out 1s forwards;
-
   @media (min-width: 500px) {
     width: 31rem;
   }
