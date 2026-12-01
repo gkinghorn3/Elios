@@ -67,11 +67,13 @@
       .title-price-row {
         display: flex;
         justify-content: space-between;
+        gap: 1rem;
         color: hsl(var(--clr-highlight));
 
         h3 {
           font-size: var(--fs-cocktail-heading);
           font-family: var(--ff-bold);
+          letter-spacing: 0.05em;
         }
       }
 
@@ -83,7 +85,9 @@
       }
 
       .specs {
-        font-size: var(--ff-cocktail-spec);
+        font-size: var(--fs-cocktail-spec);
+        margin-top: 0.25rem;
+        opacity: 0.85;
       }
     }
   

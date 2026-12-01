@@ -25,7 +25,9 @@
         }
 
         h3 {
-            font-size: clamp(1rem, 0.9201rem + 0.3279vw, 1.2rem);
+            font-size: var(--fs-usp);
+            letter-spacing: 0.08em;
+            margin-top: 0.5rem;
         }
     }
 }

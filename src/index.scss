@@ -47,18 +47,21 @@
   --clr-light: 193 5% 36%;
   --clr-highlight: 43 27% 50%;
 
-  /* font sizes */
-  --fs-heading-main: clamp(1.5rem, 0.501rem + 4.0984vw, 4rem);
-  --fs-heading-sub: clamp(2.4rem, 2.0404rem + 1.4754vw, 3.3rem);
-  --fs-content: clamp(1rem, 0.8002rem + 0.8197vw, 1.5rem);
-  --fs-btn: 1.375rem;
-  --fs-usp: clamp(1rem, 0.9501rem + 0.2049vw, 1.125rem);
+  /* font sizes: fluid between a 360px and 1280px viewport */
+  --fs-small: clamp(0.875rem, 0.8424rem + 0.1449vw, 0.9375rem);    /* 14 → 15px */
+  --fs-content: clamp(1rem, 0.9511rem + 0.2174vw, 1.125rem);       /* 16 → 18px */
+  --fs-large: clamp(1.125rem, 1.0761rem + 0.2174vw, 1.25rem);      /* 18 → 20px */
+  --fs-heading-main: clamp(1.5rem, 1.1087rem + 1.7391vw, 2.5rem);  /* 24 → 40px */
+  --fs-heading-sub: clamp(2.25rem, 1.9565rem + 1.3043vw, 3rem);    /* 36 → 48px (script; reads small) */
+  --fs-nav: clamp(0.875rem, 0.8261rem + 0.2174vw, 1rem);           /* 14 → 16px */
+  --fs-btn: var(--fs-content);
+  --fs-usp: var(--fs-small);
 
-  --fs-cocktail-heading: clamp(1.3125rem, 1.2875rem + 0.1025vw, 1.375rem);
-  --fs-cocktailspec: 1rem;
-  --fs-cocktail-profile: clamp(1.125rem, 1.0751rem + 0.2049vw, 1.25rem);
+  --fs-cocktail-heading: var(--fs-large);
+  --fs-cocktail-spec: var(--fs-small);
+  --fs-cocktail-profile: var(--fs-content);
 
-  --letter-spacing-heading: clamp(0.5rem, 0.4001rem + 0.4098vw, 0.75rem);
+  --letter-spacing-heading: 0.2em;
 
   /*font-families*/
 
@@ -115,7 +118,7 @@ body {
   line-height: 1.5;
   display: flex;
   place-items: center;
-  min-width: 100vw;
+  width: 100%;
   min-height: 100vh;
 }
 
@@ -173,7 +176,7 @@ a {
 }
 
 h1 {
-  font-size: 3.2em;
+  font-size: var(--fs-heading-main);
   line-height: 1.1;
 }
 
@@ -211,13 +214,16 @@ h1 {
   h3 {
     font-size: var(--fs-heading-sub);
     font-family: var(--ff-script);
-    margin-bottom: -17px;
+    line-height: 1.2;
+    margin-bottom: -0.3em;
   }
 
   h2 {
     font-size: var(--fs-heading-main);
     font-family: var(--ff-regular-alt);
     letter-spacing: var(--letter-spacing-heading);
+    line-height: 1.2;
+    text-align: center;
     text-transform: uppercase;
   }
 }
@@ -294,7 +300,9 @@ h1 {
 
 .credits-copyright {
   margin: 0 auto;
+  padding: 0 1rem 2rem;
   text-align: center;
+  font-size: var(--fs-small);
   opacity: 0.9;
 
   &:first-child {

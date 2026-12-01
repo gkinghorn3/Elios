@@ -29,8 +29,10 @@
       order: 2;
       height: fit-content;
       flex-basis: 55%;
+      max-width: 40rem;
       text-align: center;
-      font-size: var(--fs-content);
+      font-size: var(--fs-large);
+      line-height: 1.6;
 
       @media (min-width: 1200px) {
         order: 1

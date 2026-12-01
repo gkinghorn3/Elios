@@ -18,7 +18,8 @@ nav {
   }
 
   & * {
-    font-size: clamp(1rem, 0.8801rem + 0.4918vw, 1.3rem);
+    font-size: var(--fs-nav);
+    letter-spacing: 0.12em;
     font-family: var(--ff-bold);
     color: white;
     cursor: pointer;
